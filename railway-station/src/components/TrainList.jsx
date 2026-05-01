@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { Search, X, Train } from 'lucide-react';
 import TrainCard from './TrainCard';
 import styles from './TrainList.module.css';
 
@@ -17,8 +16,9 @@ function TrainList({ trains }) {
 
   return (
     <div className={styles.wrapper}>
+      {/* Пошук */}
       <div className={styles.searchBox}>
-        <Search size={16} color="#475569" />
+        <span className={styles.searchIcon}>🔍</span>
         <input
           className={styles.input}
           type="text"
@@ -27,18 +27,18 @@ function TrainList({ trains }) {
           onChange={(e) => setQuery(e.target.value)}
         />
         {query && (
-          <button className={styles.clear} onClick={() => setQuery('')}>
-            <X size={14} />
-          </button>
+          <button className={styles.clear} onClick={() => setQuery('')}>✕</button>
         )}
       </div>
 
+      {/* Лічильник результатів */}
       <div className={styles.meta}>
         {query
           ? `Знайдено рейсів: ${filtered.length}`
           : `Всього рейсів: ${trains.length}`}
       </div>
 
+      {/* Список карток */}
       {filtered.length > 0 ? (
         <div className={styles.list}>
           {filtered.map((train) => (
@@ -47,7 +47,7 @@ function TrainList({ trains }) {
         </div>
       ) : (
         <div className={styles.empty}>
-          <Train size={48} color="#334155" />
+          <span className={styles.emptyIcon}>🚉</span>
           <p>Рейсів не знайдено</p>
           <span>Спробуйте інший запит</span>
         </div>
