@@ -1,6 +1,7 @@
 import { useParams, useNavigate } from 'react-router-dom';
 import { useState } from 'react';
 import trains from '../data/trains';
+import WagonSelector from '../components/WagonSelector';
 import styles from './Booking.module.css';
 
 function Booking() {
@@ -36,6 +37,14 @@ function Booking() {
       </header>
 
       <main className={styles.main}>
+        <WagonSelector
+          wagons={train.wagons}
+          selectedWagon={selectedWagon}
+          onSelect={(wagon) => {
+            setSelectedWagon(wagon);
+            setSelectedSeats([]);
+          }}
+        />
       </main>
     </div>
   );
