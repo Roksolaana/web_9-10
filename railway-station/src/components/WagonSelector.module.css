@@ -21,30 +21,33 @@
   flex-direction: column;
   align-items: center;
   gap: 6px;
-  background: #1e2535;
-  border: 2px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(180deg, rgba(25, 38, 58, 0.92), rgba(21, 33, 52, 0.92));
+  border: 2px solid rgba(211, 155, 51, 0.2);
   border-radius: 12px;
   padding: 16px 24px;
   cursor: pointer;
-  transition: border-color 0.2s, background 0.2s;
+  transition: border-color 0.2s, background 0.2s, transform 0.14s, box-shadow 0.2s;
   min-width: 120px;
+  box-shadow: 0 10px 28px rgba(2, 6, 23, 0.42);
 }
 
 .wagon:hover {
-  border-color: #0ea5e9;
-  background: rgba(14, 165, 233, 0.08);
+  border-color: #d39b33;
+  background: linear-gradient(180deg, rgba(33, 48, 70, 0.95), rgba(26, 39, 60, 0.95));
+  transform: translateY(-2px);
 }
 
 .active {
-  border-color: #0ea5e9;
-  background: rgba(14, 165, 233, 0.12);
+  border-color: #d39b33;
+  background: linear-gradient(180deg, rgba(43, 58, 81, 0.96), rgba(31, 45, 66, 0.96));
+  box-shadow: 0 16px 34px rgba(211, 155, 51, 0.12);
 }
 
 .wagonNumber {
   font-size: 0.8rem;
-  color: #64748b;
+  color: #a5b6c8;
   text-transform: uppercase;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.12em;
 }
 
 .wagonType {
@@ -55,6 +58,6 @@
 
 .wagonSeats {
   font-size: 0.82rem;
-  color: #34d399;
+  color: #ffcf74;
   font-weight: 600;
 }

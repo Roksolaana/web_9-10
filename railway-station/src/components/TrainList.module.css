@@ -9,15 +9,17 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  background: #1e2535;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(145deg, rgba(25, 38, 59, 0.9), rgba(18, 29, 46, 0.9));
+  border: 1px solid rgba(211, 155, 51, 0.2);
   border-radius: 14px;
   padding: 12px 18px;
-  transition: border-color 0.2s ease;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 10px 32px rgba(2, 6, 23, 0.42);
 }
 
 .searchBox:focus-within {
-  border-color: #0ea5e9;
+  border-color: #d39b33;
+  box-shadow: 0 12px 34px rgba(211, 155, 51, 0.12);
 }
 
 .searchIcon {
@@ -35,12 +37,12 @@
 }
 
 .input::placeholder {
-  color: #475569;
+  color: #6f8397;
 }
 
 .clear {
-  background: rgba(255, 255, 255, 0.08);
-  color: #94a3b8;
+  background: rgba(211, 155, 51, 0.12);
+  color: #d8b26f;
   border-radius: 6px;
   width: 26px;
   height: 26px;
@@ -52,17 +54,17 @@
 }
 
 .clear:hover {
-  background: rgba(255, 255, 255, 0.15);
-  color: #f1f5f9;
+  background: rgba(211, 155, 51, 0.2);
+  color: #fff2d6;
 }
 
 /* META */
 .meta {
   font-size: 0.82rem;
-  color: #475569;
+  color: #8da3b7;
   padding-left: 4px;
   text-transform: uppercase;
-  letter-spacing: 0.6px;
+  letter-spacing: 0.1em;
 }
 
 /* LIST */
@@ -79,7 +81,7 @@
   align-items: center;
   gap: 8px;
   padding: 60px 20px;
-  color: #475569;
+  color: #7e92a6;
   text-align: center;
 }
 
@@ -91,7 +93,7 @@
 .empty p {
   font-size: 1.1rem;
   font-weight: 600;
-  color: #64748b;
+  color: #b4c3d4;
 }
 
 .empty span {

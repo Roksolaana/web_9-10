@@ -1,18 +1,41 @@
 .card {
-  background: #1e2535;
+  background: linear-gradient(165deg, rgba(23, 36, 56, 0.95), rgba(18, 30, 48, 0.95));
   border-radius: 16px;
   padding: 22px 26px;
   display: flex;
   flex-direction: column;
   gap: 20px;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.18);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 12px 38px rgba(2, 6, 23, 0.62);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  border: 1px solid rgba(211, 155, 51, 0.16);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before,
+.card::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  background: #0b1628;
+  border-radius: 50%;
+  transform: translateY(-50%);
+  border: 1px solid rgba(211, 155, 51, 0.2);
+}
+
+.card::before {
+  left: -9px;
+}
+
+.card::after {
+  right: -9px;
 }
 
 .card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.28);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 64px rgba(2, 6, 23, 0.66);
 }
 
 /* HEADER */
@@ -26,14 +49,14 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  background: rgba(14, 165, 233, 0.15);
-  border: 1px solid rgba(14, 165, 233, 0.3);
-  color: #38bdf8;
-  border-radius: 8px;
+  background: rgba(211, 155, 51, 0.12);
+  border: 1px solid rgba(211, 155, 51, 0.24);
+  color: #f1cf8c;
+  border-radius: 10px;
   padding: 6px 14px;
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   font-weight: 700;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.4px;
 }
 
 .trainIcon {
@@ -49,7 +72,7 @@
 .seatsCount {
   font-size: 1.5rem;
   font-weight: 800;
-  color: #34d399;
+  color: #58d7f8;
   line-height: 1;
 }
 
@@ -89,7 +112,7 @@
 .cityName {
   font-size: 1rem;
   font-weight: 600;
-  color: #94a3b8;
+  color: #a9bfd3;
 }
 
 .date {
@@ -107,8 +130,8 @@
 
 .duration {
   font-size: 0.78rem;
-  color: #64748b;
-  background: rgba(255,255,255,0.04);
+  color: #9eb3c7;
+  background: rgba(255, 255, 255, 0.06);
   padding: 3px 10px;
   border-radius: 20px;
 }
@@ -124,15 +147,15 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #0ea5e9;
+  background: #d39b33;
   flex-shrink: 0;
 }
 
 .dash {
   flex: 1;
   height: 2px;
-  background: linear-gradient(90deg, #0ea5e9, #06b6d4);
-  opacity: 0.5;
+  background: linear-gradient(90deg, #d39b33, #58d7f8);
+  opacity: 0.75;
 }
 
 /* FOOTER */
@@ -143,7 +166,7 @@
   flex-wrap: wrap;
   gap: 10px;
   padding-top: 4px;
-  border-top: 1px solid rgba(255,255,255,0.06);
+  border-top: 1px dashed rgba(211, 155, 51, 0.3);
 }
 
 .wagons {
@@ -153,9 +176,9 @@
 }
 
 .wagonBadge {
-  background: rgba(6, 182, 212, 0.12);
-  color: #22d3ee;
-  border: 1px solid rgba(6, 182, 212, 0.25);
+  background: rgba(88, 215, 248, 0.12);
+  color: #83def7;
+  border: 1px solid rgba(88, 215, 248, 0.24);
   border-radius: 6px;
   padding: 4px 10px;
   font-size: 0.78rem;
@@ -163,17 +186,19 @@
 }
 
 .btn {
-  background: linear-gradient(135deg, #0ea5e9, #06b6d4);
+  background: linear-gradient(135deg, #d39b33, #58d7f8);
   color: #fff;
   padding: 10px 22px;
   border-radius: 10px;
-  font-size: 0.9rem;
-  font-weight: 700;
+  font-size: 0.95rem;
+  font-weight: 800;
   letter-spacing: 0.3px;
-  transition: opacity 0.2s ease, transform 0.15s ease;
+  transition: opacity 0.18s ease, transform 0.12s ease, box-shadow 0.18s ease;
+  box-shadow: 0 10px 26px rgba(88, 215, 248, 0.14);
 }
 
 .btn:hover {
-  opacity: 0.88;
-  transform: scale(1.02);
+  opacity: 0.96;
+  transform: translateY(-2px) scale(1.01);
+  box-shadow: 0 18px 50px rgba(211, 155, 51, 0.2);
 }
